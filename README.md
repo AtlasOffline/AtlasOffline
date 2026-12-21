@@ -2,6 +2,8 @@ I build software you can host yourself. I’m curious how much of an AI agent ca
 
 I’m building [BrightCivic](https://brightcivic.com/) for small towns. A clerk can drop in one flyer and review a draft notice and calendar entry together. [Watch the 32-second preview](https://brightcivic.com/media/brightcivic-overview.mp4?v=1763ce69f042)
 
+I built [RescheduleBench](https://github.com/AtlasOffline/reschedulebench) to test whether AI can tell a proposed meeting change from a confirmed one.
+
 <details>
 <summary>Build note · When an empty list was the right answer</summary>
 
