@@ -4,9 +4,9 @@ I’m building [BrightCivic](https://brightcivic.com/) for small towns. A clerk 
 
 ## Try two live demos
 
-**[RescheduleBench](https://github.com/AtlasOffline/reschedulebench)** · A fictional hearing moved online. Four of five models left it at Customs Hall. I clarified when a video link replaces the meeting room and when it just lets people watch. All five then got 18/18 on the same virtual meeting cases.
+**[RescheduleBench](https://github.com/AtlasOffline/reschedulebench)** · A signed meeting notice and a visitor pass both say `08/09/2037`. One means August 9, the other September 8. Which date goes on the town calendar? I tested 10 models on 48 fictional notice pairs, each with two different prompts.
 
-[Compare the answers](https://atlasoffline.github.io/reschedulebench/report.html) (Original → vm-06) · [Score your own extractor](https://github.com/AtlasOffline/reschedulebench#try-your-extractor)
+[See how Grok handled that date](https://atlasoffline.github.io/reschedulebench/report.html#model=grok&case=hard-18&prompt=guided) · [Compare all 10 models](https://atlasoffline.github.io/reschedulebench/report.html) · [Score your own extractor](https://github.com/AtlasOffline/reschedulebench#try-your-extractor)
 
 **Community Noticeboard** · I built a searchable board and calendar for groups that already have a website. Try editing a notice in the fictional town of Alderwick. Your changes stay in your browser.
 
