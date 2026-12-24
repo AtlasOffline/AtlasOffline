@@ -8,7 +8,7 @@ I’m building [BrightCivic](https://brightcivic.com/) for small towns. A clerk 
 
 [See how Grok handled that date](https://atlasoffline.github.io/reschedulebench/report.html#model=grok&case=hard-18&prompt=guided) · [Compare all 10 models](https://atlasoffline.github.io/reschedulebench/report.html) · [Score your own extractor](https://github.com/AtlasOffline/reschedulebench#try-your-extractor)
 
-**Community Noticeboard** · I built a searchable board and calendar for groups that already have a website. Try editing a notice in the fictional town of Alderwick. Your changes stay in your browser.
+**[Community Noticeboard](https://github.com/AtlasOffline/community-noticeboard)** · I built a searchable board and calendar for groups that already have a website. Try editing a notice in the fictional town of Alderwick. Your changes stay in your browser.
 
 [Browse Alderwick](https://atlasoffline.github.io/AtlasOffline/community-noticeboard/) · [Try the editor](https://atlasoffline.github.io/AtlasOffline/community-noticeboard/editor.html)
 
